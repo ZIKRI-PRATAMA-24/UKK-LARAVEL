@@ -1,0 +1,176 @@
+.gradiant1 {
+    background: linear-gradient(135deg, #ececec, #000000);
+    background-size: 200% 200%;
+    animation: gradientAnimation 6s ease infinite;
+}
+
+.gradiant2 {
+    background: linear-gradient(135deg, #ececec, #000000);
+    background-size: 200% 200%;
+    animation: gradientAnimation 6s ease infinite;
+}
+
+.gradiant3 {
+    background: linear-gradient(135deg, #000000, #414141, #a2a2a2);
+    background-size: 200% 200%;
+    animation: gradientAnimation 6s ease infinite;
+}
+
+.kotak-r {
+    border-radius: 35px;
+}
+
+.kotak-l {
+    border-radius: 35px;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+.btn {
+    transition: 0.4s;
+}
+
+/* CARD HEADER */
+.custom-header {
+    background: linear-gradient(180deg, #2c2c2c, #1a1a1a);
+    color: white;
+    border: none;
+}
+
+/* CARD */
+.custom-card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* TABLE HEADER */
+.custom-table thead {
+    background: #2f3542;
+    color: white;
+}
+
+/* TABLE */
+.custom-table {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* BADGE */
+.badge-success-custom {
+    background: #1cc88a;
+    color: white;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.badge-danger-custom {
+    background: #e74a3b;
+    color: white;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+/* BUTTON */
+.btn-warning {
+    border-radius: 8px;
+}
+
+.btn-danger {
+    border-radius: 8px;
+}
+
+.btn-primary {
+    border-radius: 8px;
+}
+
+/* SEARCH */
+.form-control {
+    border-radius: 10px;
+}
+
+.garis {
+
+    margin-left: 10px;
+    margin-right: 5px;
+    padding-top: 90px;
+    background-color: #4f4f4f;
+    width: 0.5px;
+}
+/* Fade + geser */
+.kiri {
+    display: inline-block;
+    animation: fadeInLeft 0.75s ease-out forwards;
+}
+.kanan {
+    display: inline-block;
+    animation: fadeInRight 0.75s ease-out forwards;
+}
+
+
+/* Gambar berputar terus */
+.gambar1-1 {
+    width: 80px;
+    object-fit: cover;
+    transform-origin: center;
+
+    animation: putarLambat 7s linear infinite;
+}
+.gambar1-2 {
+    width: 300px;
+    object-fit: cover;
+    transform-origin: center;
+}
+
+/* Animasi fade dari kiri */
+@keyframes fadeInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-33px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+@keyframes fadeInRight {
+    from {
+        opacity: 0;
+        transform: translateX(43px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Rotasi lambat */
+@keyframes putarLambat {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(-360deg);
+    }
+}
+
+/* .text1 {
+    color: rgb(64, 64, 64);
+} */
+@keyframes gradientAnimation {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
